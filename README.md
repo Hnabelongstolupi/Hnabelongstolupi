@@ -1,20 +1,20 @@
 <div align="center">
 
   <!-- HERO BANNER -->
-  <a href="https://github.com/akamuRashina">
+  <a href="https://github.com/Hnabelongstolupi">
     <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,24,30&height=210&section=header&text=Luthfi%20Nur%20Zaidan&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Mobile%20Developer%20%E2%80%A2%20IoT%20Enthusiast&descFontSize=17&descAlignY=60" width="100%" alt="Header" />
   </a>
 
   <!-- TYPING SVG -->
-  <a href="https://github.com/akamuRashina">
+  <a href="https://github.com/Hnabelongstolupi">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Solo+Indie+Dev+%40+Naradev;Collaborative+Dev+%40+Digital+Aegis;Building+Cross-Platform+Mobile+with+Flutter;Full-Stack+Web+with+Laravel+%26+React" alt="Typing Subtitle" />
   </a>
 
   <p align="center">
-    <a href="https://github.com/akamuRashina">
+    <a href="https://github.com/Hnabelongstolupi">
       <img src="https://img.shields.io/badge/Solo_Brand-Naradev-6366F1?style=flat-square&logo=codeforces&logoColor=white" alt="Naradev" />
     </a>
-    <a href="https://github.com/akamuRashina">
+    <a href="https://github.com/Hnabelongstolupi">
       <img src="https://img.shields.io/badge/Team-Digital_Aegis-10B981?style=flat-square&logo=shield&logoColor=white" alt="Digital Aegis" />
     </a>
     <a href="mailto:akamurashi24@gmail.com">
@@ -35,7 +35,7 @@
 
 ### 👨‍💻 Halo, Saya Luthfi
 
-Biasa dipanggil **Upi** (atau dikenal sebagai **`@akamuRashina`** di GitHub). Saya adalah software developer yang berfokus pada pengembangan aplikasi **Mobile (Flutter)**, **Web Full-Stack (Laravel & React)**, serta integrasi sistem **Hardware / IoT**.
+Biasa dipanggil **Upi** (atau dikenal sebagai **`@Hnabelongstolupi`** di GitHub). Saya adalah software developer yang berfokus pada pengembangan aplikasi **Mobile (Flutter)**, **Web Full-Stack (Laravel & React)**, serta integrasi sistem **Hardware / IoT**.
 
 Dalam berkarya, aktivitas pengembangan saya terbagi ke dalam dua wadah:
 
@@ -137,24 +137,24 @@ Informasi repositori di bawah ini tersambung langsung dari aktivitas GitHub saya
 <div align="center">
 
   <!-- DYNAMIC GITHUB PIN CARDS -->
-  <a href="https://github.com/akamuRashina/Nexora-absensi-students-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=akamuRashina&repo=Nexora-absensi-students-&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=94A3B8" alt="Nexora Repository" />
+  <a href="https://github.com/Hnabelongstolupi/Nexora-absensi-students-">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hnabelongstolupi&repo=Nexora-absensi-students-&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=94A3B8" alt="Nexora Repository" />
   </a>
-  <a href="https://github.com/akamuRashina/tools_flowGraph">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=akamuRashina&repo=tools_flowGraph&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=94A3B8" alt="Tools FlowGraph Repository" />
+  <a href="https://github.com/Hnabelongstolupi/tools_flowGraph">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hnabelongstolupi&repo=tools_flowGraph&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=94A3B8" alt="Tools FlowGraph Repository" />
   </a>
 
   <br />
 
-  <a href="https://github.com/akamuRashina/web_sekolah">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=akamuRashina&repo=web_sekolah&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=94A3B8" alt="Web Sekolah Repository" />
+  <a href="https://github.com/Hnabelongstolupi/web_sekolah">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hnabelongstolupi&repo=web_sekolah&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=94A3B8" alt="Web Sekolah Repository" />
   </a>
-  <a href="https://github.com/akamuRashina/test_project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=akamuRashina&repo=test_project&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=94A3B8" alt="Test Project Repository" />
+  <a href="https://github.com/Hnabelongstolupi/test_project">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hnabelongstolupi&repo=test_project&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=94A3B8" alt="Test Project Repository" />
   </a>
 
   <p>
-    👉 <em>Jelajahi seluruh source code dan eksperimen lainnya langsung di tab <a href="https://github.com/akamuRashina?tab=repositories"><strong>GitHub Repositories</strong></a>.</em>
+    👉 <em>Jelajahi seluruh source code dan eksperimen lainnya langsung di tab <a href="https://github.com/Hnabelongstolupi?tab=repositories"><strong>GitHub Repositories</strong></a>.</em>
   </p>
 
 </div>
@@ -165,12 +165,12 @@ Informasi repositori di bawah ini tersambung langsung dari aktivitas GitHub saya
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=akamuRashina&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=94A3B8" alt="GitHub Stats" height="155" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=akamuRashina&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" height="155" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Hnabelongstolupi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=94A3B8" alt="GitHub Stats" height="155" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hnabelongstolupi&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" height="155" />
 
   <br />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akamuRashina&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hnabelongstolupi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" />
 
 </div>
 
@@ -182,8 +182,8 @@ Terbuka untuk diskusi proyek, eksplorasi ide perangkat lunak, maupun kolaborasi 
 
 <div align="center">
 
-  <a href="https://github.com/akamuRashina">
-    <img src="https://img.shields.io/badge/GitHub-akamuRashina-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/Hnabelongstolupi">
+    <img src="https://img.shields.io/badge/GitHub-Hnabelongstolupi-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:akamurashi24@gmail.com">
     <img src="https://img.shields.io/badge/Email-akamurashi24%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
