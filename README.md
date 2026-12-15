@@ -188,11 +188,11 @@ Terbuka untuk diskusi proyek, eksplorasi ide perangkat lunak, maupun kolaborasi 
   <a href="mailto:zaidan1095@gmail.com">
     <img src="https://img.shields.io/badge/Email-zaidan1095%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/luthfinurzaidan">
-    <img src="https://img.shields.io/badge/LinkedIn-Luthfi_Nur_Zaidan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://linkedin.com/in/luthfi-zaidan">
+    <img src="https://img.shields.io/badge/LinkedIn-Luthfi-Zaidan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/luthfinurzaidan">
-    <img src="https://img.shields.io/badge/Instagram-%40luthfinurzaidan-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://instagram.com/lxthfyy_">
+    <img src="https://img.shields.io/badge/Instagram-%40lxthfyy_-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 
   <br /><br />
