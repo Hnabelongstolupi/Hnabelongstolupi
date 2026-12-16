@@ -189,7 +189,8 @@ Terbuka untuk diskusi proyek, eksplorasi ide perangkat lunak, maupun kolaborasi 
     <img src="https://img.shields.io/badge/Email-zaidan1095%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/luthfi-zaidan-99380a423">
-    <img src="https://img.shields.io/badge/LinkedIn-Luthfi-Zaidan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Luthfi%20Zaidan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+
   </a>
   <a href="https://instagram.com/lxthfyy_">
     <img src="https://img.shields.io/badge/Instagram-%40lxthfyy_-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
